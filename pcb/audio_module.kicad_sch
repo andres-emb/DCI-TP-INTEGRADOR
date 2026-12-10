@@ -15,23 +15,13 @@
 		(comment 4 "Document Id: AUD-SHIELD-001")
 	)
 	(lib_symbols
-		(symbol "Connector_Audio:NMJ4HFD2"
+		(symbol "Connector_Audio:AudioJack2_Ground"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "NMJ4HFD2"
 				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -41,29 +31,17 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ4HFD2_Horizontal"
-				(at 0 5.08 0)
+			(property "Value" "AudioJack2_Ground"
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.neutrik.com/en/product/nmj4hfd2"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "M Series, 6.35mm (1/4in) mono jack, switched, with full threaded nose and straight PCB pins"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -74,7 +52,29 @@
 					)
 				)
 			)
-			(property "ki_keywords" "audio jack receptacle mono headphones phone TS connector neutrik"
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "audio jack receptacle mono phone headphone TS connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,10 +96,10 @@
 					)
 				)
 			)
-			(symbol "NMJ4HFD2_0_1"
+			(symbol "AudioJack2_Ground_0_1"
 				(rectangle
-					(start -2.54 0)
-					(end -3.81 -2.54)
+					(start -2.54 -2.54)
+					(end -3.81 0)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -108,19 +108,6 @@
 						(type outline)
 					)
 				)
-				(rectangle
-					(start 2.54 6.35)
-					(end -2.54 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "NMJ4HFD2_1_1"
 				(polyline
 					(pts
 						(xy 0 0) (xy 0.635 -0.635) (xy 1.27 0) (xy 2.54 0)
@@ -133,33 +120,20 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0.635 4.826) (xy 0.889 4.318)
-					)
+				(rectangle
+					(start 2.54 3.81)
+					(end -2.54 -2.54)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 				(polyline
 					(pts
-						(xy 1.778 -0.254) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy -0.635 5.08) (xy -0.635 0) (xy -1.27 -0.635) (xy -1.905 0)
+						(xy 2.54 2.54) (xy -0.635 2.54) (xy -0.635 0) (xy -1.27 -0.635) (xy -1.905 0)
 					)
 					(stroke
 						(width 0.254)
@@ -169,32 +143,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 0.635 2.54) (xy 0.635 4.826) (xy 0.381 4.318)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 1.778 -2.54) (xy 1.778 -0.254) (xy 1.524 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "AudioJack2_Ground_1_1"
 				(pin passive line
-					(at 5.08 5.08 180)
+					(at 0 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -203,7 +155,7 @@
 							)
 						)
 					)
-					(number "S"
+					(number "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -221,7 +173,7 @@
 							)
 						)
 					)
-					(number "SN"
+					(number "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -240,24 +192,6 @@
 						)
 					)
 					(number "T"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "TN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2286,16 +2220,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
-			(pin_names
-				(offset 1.016)
-			)
+		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
+			(property "Reference" "FID"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2305,7 +2236,7 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole"
+			(property "Value" "Fiducial"
 				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2337,7 +2268,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "Description" "Fiducial Marker"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2348,7 +2279,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "mounting hole"
+			(property "ki_keywords" "fiducial marker"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2359,7 +2290,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
+			(property "ki_fp_filters" "Fiducial*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2370,16 +2301,16 @@
 					)
 				)
 			)
-			(symbol "MountingHole_0_1"
+			(symbol "Fiducial_0_1"
 				(circle
 					(center 0 0)
 					(radius 1.27)
 					(stroke
-						(width 1.27)
+						(width 0.508)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 			)
@@ -3167,7 +3098,7 @@
 		)
 		(uuid "ba735902-a825-46df-8cf3-2b0080370429")
 	)
-	(text "MOUNTING HOLES"
+	(text "FIDUCIALS"
 		(exclude_from_sim no)
 		(at 222.758 71.882 0)
 		(effects
@@ -3220,7 +3151,7 @@
 		(uuid "395796b7-a8e7-4974-81e4-fae3f2e4a651")
 	)
 	(junction
-		(at 86.36 121.92)
+		(at 86.36 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46348a98-a270-4c0a-a64f-617acff57bc3")
@@ -3250,7 +3181,7 @@
 		(uuid "80043956-4418-4c25-ba4b-b121b0a63184")
 	)
 	(junction
-		(at 185.42 120.65)
+		(at 185.42 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d36bba8-59aa-41be-a982-4470ae8b41f3")
@@ -3290,6 +3221,10 @@
 	(no_connect
 		(at 121.92 182.88)
 		(uuid "18a056f6-6458-4343-bc00-4a4b156cd950")
+	)
+	(no_connect
+		(at 199.39 123.19)
+		(uuid "210bf13b-81bb-4ab2-89ac-cdc116f17fc7")
 	)
 	(no_connect
 		(at 148.59 168.91)
@@ -3336,20 +3271,16 @@
 		(uuid "921e13e8-36bf-4094-823d-cdde69648a18")
 	)
 	(no_connect
-		(at 193.04 118.11)
-		(uuid "9495449a-b4bc-4021-a4cb-29d8b920730d")
-	)
-	(no_connect
 		(at 121.92 172.72)
 		(uuid "964fa880-fbad-4e9b-8004-8f995697e778")
 	)
 	(no_connect
-		(at 148.59 173.99)
-		(uuid "9d8562ec-f22e-4505-94fa-04a555cc943a")
+		(at 100.33 124.46)
+		(uuid "9d78e8ed-3834-4159-b954-37a3f39bf1fa")
 	)
 	(no_connect
-		(at 93.98 119.38)
-		(uuid "a9bc8a41-0071-407f-bf6d-75996f5f3a4c")
+		(at 148.59 173.99)
+		(uuid "9d8562ec-f22e-4505-94fa-04a555cc943a")
 	)
 	(no_connect
 		(at 121.92 165.1)
@@ -3362,14 +3293,6 @@
 	(no_connect
 		(at 148.59 171.45)
 		(uuid "c983106f-b616-4c4c-846c-81474764976b")
-	)
-	(no_connect
-		(at 93.98 124.46)
-		(uuid "ccdaded4-2edc-4c68-9c97-861795a805f1")
-	)
-	(no_connect
-		(at 193.04 123.19)
-		(uuid "d8b55d00-2823-4981-99d9-7c20e72b99f8")
 	)
 	(no_connect
 		(at 148.59 179.07)
@@ -3401,7 +3324,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 120.65) (xy 185.42 120.65)
+			(xy 165.1 119.38) (xy 185.42 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3441,13 +3364,23 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 120.65) (xy 185.42 124.46)
+			(xy 185.42 119.38) (xy 185.42 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1e53f884-8fce-411d-934c-9029f34c1420")
+		(uuid "1a3d61e8-3e13-418b-a47e-d1ec261fb783")
+	)
+	(wire
+		(pts
+			(xy 86.36 120.65) (xy 86.36 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20cf5570-6f9a-4b87-a386-7f2f1a35aa13")
 	)
 	(wire
 		(pts
@@ -3551,7 +3484,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 120.65) (xy 157.48 120.65)
+			(xy 143.51 119.38) (xy 157.48 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3621,7 +3554,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 116.84) (xy 93.98 116.84)
+			(xy 74.93 116.84) (xy 95.25 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3638,6 +3571,16 @@
 			(type default)
 		)
 		(uuid "516bc591-3f21-4a20-a2d3-75f8a2130a9a")
+	)
+	(wire
+		(pts
+			(xy 95.25 119.38) (xy 93.98 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55730778-6a7d-4c05-887d-0188999a354e")
 	)
 	(wire
 		(pts
@@ -3661,17 +3604,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 119.38) (xy 143.51 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60aa7874-ad52-4716-8e38-2edc0655c792")
-	)
-	(wire
-		(pts
-			(xy 62.23 121.92) (xy 86.36 121.92)
+			(xy 62.23 120.65) (xy 86.36 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3751,7 +3684,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 115.57) (xy 193.04 115.57)
+			(xy 173.99 115.57) (xy 194.31 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3791,7 +3724,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 121.92) (xy 93.98 121.92)
+			(xy 86.36 120.65) (xy 93.98 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4031,33 +3964,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 121.92) (xy 54.61 121.92)
+			(xy 44.45 120.65) (xy 54.61 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c47231be-ad5d-4088-8b41-7179d240b07a")
-	)
-	(wire
-		(pts
-			(xy 86.36 121.92) (xy 86.36 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c53f7af1-fa39-4dad-8b2d-99701e63e417")
-	)
-	(wire
-		(pts
-			(xy 44.45 120.65) (xy 44.45 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7f6853b-7e49-4055-bc2c-9e30c6ca8bed")
 	)
 	(wire
 		(pts
@@ -4181,6 +4094,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 119.38) (xy 93.98 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e25b5dbd-9803-4f06-8964-fabe74001829")
+	)
+	(wire
+		(pts
 			(xy 181.61 27.94) (xy 181.61 36.83)
 		)
 		(stroke
@@ -4188,6 +4111,16 @@
 			(type default)
 		)
 		(uuid "e83b5add-72b5-46ef-9749-c99cb584ad5c")
+	)
+	(wire
+		(pts
+			(xy 194.31 119.38) (xy 194.31 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88ce5fd-65ef-4d5c-96f7-ec274e1faab0")
 	)
 	(wire
 		(pts
@@ -4241,7 +4174,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 120.65) (xy 193.04 120.65)
+			(xy 185.42 119.38) (xy 194.31 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4340,7 +4273,7 @@
 		(uuid "69d4558b-02e4-42c1-89db-15b0da3f14a0")
 	)
 	(label "BCLK"
-		(at 59.69 170.18 0)
+		(at 59.69 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4360,7 +4293,7 @@
 		(uuid "a8ee699d-4840-4acf-8b07-9a33a71b5cc0")
 	)
 	(label "DIN"
-		(at 59.69 165.1 0)
+		(at 59.69 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4380,7 +4313,7 @@
 		(uuid "e1fe3c19-1064-4e38-9e32-8c2de1df6c01")
 	)
 	(label "LRCLK"
-		(at 59.69 167.64 0)
+		(at 59.69 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4470,92 +4403,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Audio:NMJ4HFD2")
-		(at 99.06 121.92 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "04b9d5a8-7c61-4bb4-ac86-8f7d0ebe3d6f")
-		(property "Reference" "J5"
-			(at 99.695 111.125 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NMJ4HFD2"
-			(at 99.695 113.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ4HFD2_Horizontal"
-			(at 99.06 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.neutrik.com/en/product/nmj4hfd2"
-			(at 99.06 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "M Series, 6.35mm (1/4in) mono jack, switched, with full threaded nose and straight PCB pins"
-			(at 99.06 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "S"
-			(uuid "f4e8db33-c2e6-4cfc-85cc-700b0cdc0a14")
-		)
-		(pin "SN"
-			(uuid "032e4e90-915f-4c61-8e3f-a48ce1f23507")
-		)
-		(pin "TN"
-			(uuid "7ffc6972-1534-4760-9a39-6a400819c0ce")
-		)
-		(pin "T"
-			(uuid "a324f0a9-f550-4728-97b3-9f92ba028d6d")
-		)
-		(instances
-			(project "audio_module"
-				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 135.89 24.13 0)
 		(unit 1)
@@ -4628,6 +4475,89 @@
 			(project "audio_module"
 				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack2_Ground")
+		(at 199.39 118.11 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "064e54e8-7853-4476-ab57-59d89685a3c1")
+		(property "Reference" "J6"
+			(at 200.025 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack"
+			(at 200.025 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
+			(at 199.39 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve"
+			(at 199.39 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "G"
+			(uuid "6d230f6c-fd87-45d2-8e0c-a638d64a4dc7")
+		)
+		(pin "T"
+			(uuid "032fb3f4-2e85-4f87-9f4c-c55cc30b833e")
+		)
+		(pin "S"
+			(uuid "a02582d9-9a18-4f45-b9c8-3795e45577bb")
+		)
+		(instances
+			(project "audio_module"
+				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -5081,82 +5011,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 232.41 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "158481ac-c70e-49e0-83ef-bd23fed211ed")
-		(property "Reference" "H3"
-			(at 234.95 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 234.95 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 232.41 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 232.41 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "audio_module"
-				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Custom_Audio:MAX98357AETE")
 		(at 35.56 38.1 0)
 		(unit 1)
@@ -5272,8 +5126,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 252.73 86.36 0)
+		(lib_id "Mechanical:Fiducial")
+		(at 257.81 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5282,9 +5136,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "17f1cd0e-d428-4077-ad2a-0b62b2f58126")
-		(property "Reference" "H4"
-			(at 255.27 85.0899 0)
+		(uuid "188d3263-fbef-41a2-a3e0-4c06dcf6d9db")
+		(property "Reference" "FID4"
+			(at 260.35 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5294,8 +5148,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 255.27 87.6299 0)
+		(property "Value" "Fiducial"
+			(at 260.35 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5305,8 +5159,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 252.73 86.36 0)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 257.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5317,7 +5171,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 86.36 0)
+			(at 257.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,8 +5181,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 252.73 86.36 0)
+		(property "Description" "Fiducial Marker"
+			(at 257.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5341,7 +5195,159 @@
 		(instances
 			(project "audio_module"
 				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "H4")
+					(reference "FID4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 231.14 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "236e7f7c-5ee2-43f8-849f-54458f7f1caa")
+		(property "Reference" "FID1"
+			(at 233.68 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 233.68 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 231.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 231.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "audio_module"
+				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 257.81 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25632592-acff-4179-bf05-f934fd28519f")
+		(property "Reference" "FID2"
+			(at 260.35 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 260.35 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 257.81 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 257.81 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "audio_module"
+				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
+					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -6069,82 +6075,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 232.41 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fc28488-024c-43eb-b188-854fd43c74f0")
-		(property "Reference" "H1"
-			(at 234.95 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 234.95 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 232.41 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 232.41 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "audio_module"
-				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Custom_Audio:MAX98357AETE")
 		(at 135.89 38.1 0)
 		(unit 1)
@@ -6832,82 +6762,6 @@
 			(project "audio_module"
 				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 252.73 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "63ae4468-0a48-44bb-bc58-e5e47899c3a9")
-		(property "Reference" "H2"
-			(at 255.27 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 255.27 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 252.73 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 252.73 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "audio_module"
-				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -7653,7 +7507,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 161.29 120.65 90)
+		(at 161.29 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7663,7 +7517,7 @@
 		(dnp no)
 		(uuid "790d183e-8af6-44e4-a5f8-cdcc990582f1")
 		(property "Reference" "FB4"
-			(at 161.29 125.095 90)
+			(at 161.29 123.825 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7673,7 +7527,7 @@
 			)
 		)
 		(property "Value" "600R 2A"
-			(at 161.29 127.635 90)
+			(at 161.29 126.365 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7683,7 +7537,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
-			(at 161.29 122.428 90)
+			(at 161.29 121.158 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,7 +7548,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 120.65 0)
+			(at 161.29 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7705,7 +7559,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
-			(at 161.29 120.65 0)
+			(at 161.29 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7809,18 +7663,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
-		(at 58.42 121.92 90)
+		(lib_id "Connector_Audio:AudioJack2_Ground")
+		(at 100.33 119.38 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "850998fe-bf7e-46b7-8f88-d7d6bb7d462b")
-		(property "Reference" "FB2"
-			(at 58.42 126.365 90)
+		(uuid "7ba009c7-5b05-4bfb-a59a-0989015411bc")
+		(property "Reference" "J5"
+			(at 100.965 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7829,8 +7684,8 @@
 				)
 			)
 		)
-		(property "Value" "600R 2A"
-			(at 58.42 128.905 90)
+		(property "Value" "AudioJack"
+			(at 100.965 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7839,8 +7694,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
-			(at 58.42 123.698 90)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
+			(at 100.33 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7851,7 +7706,89 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 121.92 0)
+			(at 100.33 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve"
+			(at 100.33 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "G"
+			(uuid "0f6e1873-311f-42d6-abb8-e7e535481299")
+		)
+		(pin "T"
+			(uuid "f323f12e-3e08-4602-9765-a30d8384c548")
+		)
+		(pin "S"
+			(uuid "7e5c3ed1-5549-4050-bf31-42c930d00fa3")
+		)
+		(instances
+			(project "audio_module"
+				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead")
+		(at 58.42 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "850998fe-bf7e-46b7-8f88-d7d6bb7d462b")
+		(property "Reference" "FB2"
+			(at 58.42 125.095 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "600R 2A"
+			(at 58.42 127.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
+			(at 58.42 122.428 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7862,7 +7799,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
-			(at 58.42 121.92 0)
+			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,92 +7819,6 @@
 			(project "audio_module"
 				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
 					(reference "FB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Audio:NMJ4HFD2")
-		(at 198.12 120.65 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "87dfe5b0-b3c8-42ec-871e-0f19ae4dd3b3")
-		(property "Reference" "J6"
-			(at 198.755 109.855 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NMJ4HFD2"
-			(at 198.755 112.395 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ4HFD2_Horizontal"
-			(at 198.12 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.neutrik.com/en/product/nmj4hfd2"
-			(at 198.12 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "M Series, 6.35mm (1/4in) mono jack, switched, with full threaded nose and straight PCB pins"
-			(at 198.12 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "S"
-			(uuid "8521755e-616e-4328-8c57-ed7f7e3ef2c0")
-		)
-		(pin "SN"
-			(uuid "cb1dee63-9544-4165-9979-9d0921358d20")
-		)
-		(pin "TN"
-			(uuid "4b1c3179-f433-4394-8223-2d50659bfeba")
-		)
-		(pin "T"
-			(uuid "74441f84-002d-49cd-b93d-5c6c55e9176c")
-		)
-		(instances
-			(project "audio_module"
-				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -8558,6 +8409,82 @@
 				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
 					(reference "U2")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 231.14 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8ea0762-1c24-4e81-85b9-f4a6fa55c0d7")
+		(property "Reference" "FID3"
+			(at 233.68 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 233.68 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 231.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 231.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "audio_module"
+				(path "/abc2aa30-b67d-46b1-8168-583c9ea63ea6"
+					(reference "FID3")
+					(unit 1)
 				)
 			)
 		)
