@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.23,
-          "width": 1.23
+          "height": 0.825,
+          "width": 0.25
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -202,7 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
+          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -216,7 +216,7 @@
         0.0,
         0.2,
         0.3,
-        0.5
+        0.6
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -549,7 +549,7 @@
       "plot": "",
       "specctra_dsn": "",
       "step": "",
-      "vrml": ""
+      "vrml": "3dmodels/audio_module.wrl"
     },
     "page_layout_descr_file": ""
   },
